@@ -1,5 +1,6 @@
-from sklearn import linear_model
-from Code_Recup_Donnee_Projet_IA import dico_données
+from sklearn import linear_model 
+import numpy as np
+from Code_Recup_Donnee_Projet_IA import recup_info
 
 Features = np.array([dico_données['Durée'], dico_données['Budget'], dico_données['Date de naissance'],
                      dico_données['Date de production jour']]).T
