@@ -160,5 +160,5 @@ def recup_info ():
     #    print(key," : ",dico_données[key])
     return dico_données
 
-print('\n fin de la fonction\n test appelle fonction :')
-print(recup_info()['Budget'])
+#print('\n fin de la fonction\n test appelle fonction :')
+#print(recup_info()['Budget'])
