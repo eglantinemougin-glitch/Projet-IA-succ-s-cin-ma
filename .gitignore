@@ -1,5 +1,5 @@
 # ignore fichier csv
 * .csv
 * .xlsx
-tmp/.vscode
-* .vscode
+#tmp/.vscode
+#* .vscode
