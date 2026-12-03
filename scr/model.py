@@ -1,9 +1,10 @@
 from sklearn import linear_model 
 import numpy as np
-from data.Code_Recup_Donnee_Projet_IA import recup_info
+from data.Code_Recup_Donnee_Projet_IA import recup_info # appel de la fonction recup_info du fichier 
 
-dico_données = recup_info()
-print(dico_données)
+dico_données = recup_info() #dictionnaire contenant les données
+#print(dico_données)
+
 Features = np.array([dico_données['Durée'], dico_données['Budget'], dico_données['Date de naissance'],
                      dico_données['Date de production jour']]).T
 Target = np.array(dico_données['Gain mondial'])
