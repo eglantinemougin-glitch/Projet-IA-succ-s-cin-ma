@@ -18,24 +18,33 @@
     <main>
 
         <H2><em>* indique une question obligatoire.</em></H2>
-        <ol>
-            <li><em>indiquer la date de sortie de votre film</em>
-                <button id="valider">je valide</button>
-            </li>
-            <li><em>indiquer le ou les genres du film</em>
-                <button id="valider">je valide</button>
-            </li>
-            <li><em>indiquer la durée (en min) du film</em>
-                <button id="valider">je valide</button>
-            </li>
-            <li><em>indiquer la date de naissance du réalisateur du film</em>
-                <button id="valider">je valide</button>
-            </li>
-            <li><em>indiquer le budget innitial accorder au film</em>
-                <button id="valider">je valide</button>
-            </li>
-        </ol>
-       
+        <form id="mon form">
+            <ol>
+                <li><em> <label for="Date">indique la date de sortie de ton film :</label></em>
+                    <input type="date" /> 
+                    <button id="valider">je valide</button>
+                </li>
+                <li><em> <label for="genres">indiquer le ou les genres du film :</label></em>
+                    <select id="genre_film">
+                        <option value="Horreur">Horreur</option>
+                        <option value="Comedie">Comédie</option>
+                    </select>
+                    <button id="valider">je valide</button>
+                </li>
+                <li><em><label for="duree">indiquer la durée (en min) du film :</label></em>
+                    <input type="number" /> 
+                    <button id="valider">je valide</button>
+                </li>
+                <li><em><label for="date_real">indiquer la date de naissance du réalisateur du film</label></em>
+                    <input type="date" /> 
+                    <button id="valider">je valide</button>
+                </li>
+                <li><em><label for="budget">indiquer le budget initial du film :</label></em>
+                    <input type="text" id="budget" />
+                    <button id="valider">je valide</button>
+                </li>
+            </ol>
+        </form>   
     </main>
 
     <footer> 
