@@ -5,7 +5,7 @@ base_init = {}
 # code d'Eglantine !!!
 base_finale ={}
 
-modèle = csv.reader(open('movie_statistic_dataset_modif.csv', mode='r', newline='', encoding='utf-8', errors="ignore"),delimiter=",")
+modèle = csv.reader(open('movie_statistic_dataset.csv', mode='r', newline='', encoding='utf-8', errors="ignore"),delimiter=",")
 copie = csv.writer(open('movie_statistic_dataset_modif.csv', mode='w', newline='', encoding='utf-8',errors="ignore"),delimiter=",")
 
 Première_ligne = next(modèle)
