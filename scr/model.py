@@ -1,4 +1,7 @@
-from sklearn import linear_model 
+#from sklearn import linear_model 
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LinearRegression
 import numpy as np
 from data.Code_Recup_Donnee_Projet_IA import recup_info # appel de la fonction recup_info du fichier 
 
@@ -20,6 +23,12 @@ dico = {"Titre" : 0,                   #A
         "Gain mondial" : 13            #N
         }
 
-print("Forme de Features :", Features.shape)
-print("Forme de Target :", Target.shape)
+
+#print("Forme de Features :", Features.shape)
+#print("Forme de Target :", Target.shape)
+
+def create_model():
+    return make_pipeline(
+        StandardScaler(),
+        LinearRegression() ) 
 

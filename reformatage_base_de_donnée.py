@@ -22,8 +22,5 @@ for l in range (len(liste_dicos)):
     for key in liste_dicos[l].keys():
         ligne_vide[i] == liste_dicos[l][key]
         i+= 1
+    copie.writerow(ligne)
     
-
-
-#for ligne in Toutes_lignes :
-#   copie.writerow(ligne)
