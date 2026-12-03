@@ -3,4 +3,4 @@
 * .xlsx
 tmp/.vscode
 * .vscode
-temp/__pycache__
+#temp/__pycache__
