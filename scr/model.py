@@ -22,3 +22,4 @@ dico = {"Titre" : 0,                   #A
 
 print("Forme de Features :", Features.shape)
 print("Forme de Target :", Target.shape)
+
