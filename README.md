@@ -18,5 +18,5 @@ Les colonnes devrais être remplis "jusqu'à" la colonne N
 
 **PS** : Certainne colonnes présentes des information au delà de cette colonne. Cela est du au fait que certain titre de film contiennent des virgules.
 Pour réglé cela :
-* Soit décaler et concaténé les titres de films manuellement. 
+* Soit décaler et concaténé les titres de films manuellement (il y en a 43 a faire)
 * Soit utiliser un code (pas encore fonctionnel)
