@@ -2,25 +2,33 @@
 import csv
 
 base_init = {}
-liste_dicos = []
+liste_ligne = []
+
+copie = csv.writer(open('movie_statistic_dataset_modif.csv', mode='w', newline='', encoding='utf-8',errors="ignore"),delimiter=";")
+
 with open('movie_statistic_dataset.csv', encoding='utf-8-sig') as csvfile:
-    reader = csv.DictReader(csvfile, delimiter=';')
+    reader = csv.reader(csvfile, delimiter=';')
     for row in reader:
-        liste_dicos.append(dict(row))
+        liste_ligne.append(row)
+        print(row)
+        if len(liste_ligne) > 1 :
+            if '/' not in row[1]:
+                l = 0
+                titre = ''
+                while '/' not in row[1+l]:
+                    l+=1
+                for i in range (1+l):
+                    titre += row[i]
+                print(titre)
+                for i in range (l) :
+                    row.pop(i+1)
+                row[0] = titre
+                copie.writerow(row)
+            else :
+                copie.writerow(row)
+        else :
+            copie.writerow(row)
 base_finale ={}
+print(liste_ligne[1])
 
-x= 0
-for key in liste_dicos[0].keys():
-    x += 1
-
-#print(liste_dicos[50])
-copie = csv.writer(open('movie_statistic_dataset_modif.csv', mode='w', newline='', encoding='utf-8',errors="ignore"),delimiter=",")
-
-for l in range (len(liste_dicos)):
-    ligne_vide = [None for i in range (x)]
-    i = 0
-    for key in liste_dicos[l].keys():
-        ligne_vide[i] == liste_dicos[l][key]
-        i+= 1
-    copie.writerow(ligne)
     
