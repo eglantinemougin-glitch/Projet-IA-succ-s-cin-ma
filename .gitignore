@@ -1,6 +1,7 @@
-# ignore fichier csv
+# ignore fichier et dossier
 * .csv
 * .xlsx
 tmp/.vscode
 * .vscode
-#temp/__pycache__
+* .ipynb
+temp/__pycache__
